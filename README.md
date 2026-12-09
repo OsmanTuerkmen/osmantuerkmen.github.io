@@ -1,2 +1,2 @@
 # osman-website
-Persönliche Webseite von Osman Türkmen
+Personal website of Osman Türkmen
