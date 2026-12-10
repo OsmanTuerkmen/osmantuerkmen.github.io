@@ -6,13 +6,13 @@ if (toggle && navigation) {
   const closeMenu = () => {
     navigation.classList.remove('is-open');
     toggle.setAttribute('aria-expanded', 'false');
-    toggle.textContent = 'Menü';
+    toggle.textContent = 'Menu';
   };
   toggle.addEventListener('click', () => {
     const expanded = toggle.getAttribute('aria-expanded') !== 'true';
     toggle.setAttribute('aria-expanded', String(expanded));
     navigation.classList.toggle('is-open', expanded);
-    toggle.textContent = expanded ? 'Schließen' : 'Menü';
+    toggle.textContent = expanded ? 'Close' : 'Menu';
   });
   navigation.addEventListener('click', (event) => {
     if (event.target.closest('a')) closeMenu();

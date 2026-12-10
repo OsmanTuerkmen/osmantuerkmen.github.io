@@ -1,29 +1,29 @@
-# Osman Türkmen · Persönliche Website
+# Osman Türkmen · Personal Website
 
-Eine erste deutsche Portfolio-Vorlage für GitHub Pages. Statisches HTML, CSS und JavaScript; kein Build und keine Installation erforderlich.
+An initial English portfolio template for GitHub Pages. Built with static HTML, CSS and JavaScript; no build step or installation required.
 
-## Inhalte anpassen
+## Editing the content
 
-- `index.html`: Texte, Projekte, Berufserfahrung, Kontakt und Metadaten.
-- `styles.css`: Farben unter `:root`, Schrift, Layout und responsive Ansichten.
-- `script.js`: mobiles Menü und Jahreszahl.
-- `favicon.svg`: Monogramm im Browser-Tab.
+- index.html: copy, projects, experience, contact details and metadata.
+- styles.css: colors in :root, typography, layout and responsive styles.
+- script.js: mobile navigation and the current year.
+- favicon.svg: browser-tab monogram.
 
-Die Biografie, Projektbeschreibungen und Links basieren auf dem öffentlichen Profil-README von [OsmanTuerkmen](https://github.com/OsmanTuerkmen/OsmanTuerkmen), abgerufen am 10. Dezember 2026. Vor einer endgültigen Veröffentlichung bitte Aktualität und Formulierungen prüfen. Projektgrafiken sind Illustrationen und keine Screenshots. Es werden keine externen Schriftarten, Analyse-Dienste oder Cookies eingebunden.
+The biography, project descriptions and links are based on [OsmanTuerkmen’s public profile README](https://github.com/OsmanTuerkmen/OsmanTuerkmen), retrieved on December 10, 2026. Please review the wording and confirm that the information is current before final publication. Project visuals are illustrations, not screenshots. The website does not load external fonts, analytics services or cookies.
 
-## Vorschau
+## Preview
 
-`index.html` direkt im Browser öffnen. Die Website funktioniert auch ohne JavaScript; dann bleiben alle Navigationslinks sichtbar.
+Open index.html directly in a browser. The website also works without JavaScript; all navigation links remain visible in that case.
 
-## GitHub Pages aktivieren
+## Enabling GitHub Pages
 
-1. Im Repository **Settings → Pages** öffnen.
-2. Unter **Build and deployment** die Quelle **Deploy from a branch** wählen.
-3. Branch **main**, Ordner **/ (root)** auswählen und speichern.
-4. Nach erfolgreicher Bereitstellung lautet die erwartete Adresse: `https://osmantuerkmen.github.io/osman-website/`.
+1. Open **Settings → Pages** in the repository.
+2. Under **Build and deployment**, select **Deploy from a branch**.
+3. Select the **main** branch and **/ (root)** folder, then save.
+4. Once deployment succeeds, the expected address is https://osmantuerkmen.github.io/osman-website/.
 
-Die Adresse ist erst nach erfolgreicher Bereitstellung erreichbar. Relative Asset-Pfade unterstützen den Repository-Unterpfad.
+The address only becomes available after a successful deployment. Relative asset paths support hosting under the repository subpath.
 
-Bei einem privaten Repository benötigt GitHub Pages einen passenden bezahlten GitHub-Tarif. Mit GitHub Free muss das Repository für Pages öffentlich sein. Die Sichtbarkeit wurde im Rahmen der Vorlagenerstellung nicht geändert.
+GitHub Pages for a private repository requires an eligible paid GitHub plan. With GitHub Free, the repository must be public to use Pages. Repository visibility has not been changed as part of creating this template.
 
-[GitHub-Dokumentation zu Publishing-Quellen](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)
+[GitHub documentation on publishing sources](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)
