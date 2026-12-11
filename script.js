@@ -13,9 +13,43 @@ if ('IntersectionObserver' in window) {
       observer.unobserve(el);
     }
   }, { rootMargin: '0px 0px -8% 0px' });
-  document.querySelectorAll('.section-heading, .about-copy, .project, .experience-list article, .toolkit-grid > div, .contact-inner > *').forEach((el) => {
+  document.querySelectorAll('.section-heading, .about-copy, .timeline, .timeline-item, .project, .toolkit-grid > div, .contact-inner > *').forEach((el) => {
     if (el.getBoundingClientRect().top < window.innerHeight) return;
     el.classList.add('reveal');
     observer.observe(el);
   });
+}
+
+// Nav: highlight the link of the section in view; the indicator slides between links.
+const nav = document.querySelector('#navigation');
+const indicator = nav && nav.querySelector('.nav-indicator');
+if (nav && indicator && 'IntersectionObserver' in window) {
+  const links = [...nav.querySelectorAll('a[href^="#"]')];
+  let current = null;
+  const place = (link) => {
+    links.forEach((a) => (a === link ? a.setAttribute('aria-current', 'location') : a.removeAttribute('aria-current')));
+    current = link;
+    // The dark contact pill marks itself; no highlight behind it.
+    if (!link || link.classList.contains('nav-contact') || !link.offsetWidth) {
+      indicator.style.opacity = '0';
+      return;
+    }
+    const firstShow = indicator.style.opacity !== '1';
+    if (firstShow) indicator.style.transition = 'none'; // appear in place instead of sliding in from the left edge
+    indicator.style.transform = `translateX(${link.offsetLeft}px)`;
+    indicator.style.width = `${link.offsetWidth}px`;
+    if (firstShow) {
+      void indicator.offsetWidth;
+      indicator.style.transition = '';
+    }
+    indicator.style.opacity = '1';
+  };
+  const spy = new IntersectionObserver((entries) => {
+    for (const entry of entries) {
+      if (!entry.isIntersecting) continue;
+      place(links.find((a) => a.hash === `#${entry.target.id}`) || null);
+    }
+  }, { rootMargin: '-45% 0px -50% 0px' });
+  document.querySelectorAll('main > section[id]').forEach((section) => spy.observe(section));
+  window.addEventListener('resize', () => place(current));
 }

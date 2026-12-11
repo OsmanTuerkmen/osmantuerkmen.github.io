@@ -6,7 +6,7 @@ An initial English portfolio template for GitHub Pages. Built with static HTML, 
 
 - index.html: copy, projects, experience, contact details and metadata.
 - styles.css: colors in :root, typography, layout and responsive styles.
-- script.js: the current year and the scroll-in reveal of sections.
+- script.js: the current year, the scroll-in reveal of sections and the nav highlight for the section in view.
 - favicon.svg: browser-tab monogram.
 - assets/osman-tuerkmen.jpg: portrait shown in the hero (square crop).
 - assets/logos/: locally hosted employer logos; see [logo sources](assets/logos/SOURCES.md).
