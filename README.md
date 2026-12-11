@@ -6,8 +6,9 @@ An initial English portfolio template for GitHub Pages. Built with static HTML, 
 
 - index.html: copy, projects, experience, contact details and metadata.
 - styles.css: colors in :root, typography, layout and responsive styles.
-- script.js: mobile navigation and the current year.
+- script.js: the current year and the scroll-in reveal of sections.
 - favicon.svg: browser-tab monogram.
+- assets/osman-tuerkmen.jpg: portrait shown in the hero (square crop).
 - assets/logos/: locally hosted employer logos; see [logo sources](assets/logos/SOURCES.md).
 
 The biography, project descriptions and links are based on [OsmanTuerkmen’s public profile README](https://github.com/OsmanTuerkmen/OsmanTuerkmen), retrieved on December 10, 2026. Please review the wording and confirm that the information is current before final publication. Project visuals are illustrations, not screenshots. The website does not load external fonts, analytics services or cookies.
