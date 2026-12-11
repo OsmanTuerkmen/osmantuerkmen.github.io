@@ -17,15 +17,10 @@ The biography, project descriptions and links are based on [OsmanTuerkmen’s pu
 
 Open index.html directly in a browser. The website also works without JavaScript; all navigation links remain visible in that case.
 
-## Enabling GitHub Pages
+## Hosting
 
-1. Open **Settings → Pages** in the repository.
-2. Under **Build and deployment**, select **Deploy from a branch**.
-3. Select the **main** branch and **/ (root)** folder, then save.
-4. Once deployment succeeds, the expected address is https://osmantuerkmen.github.io/osman-website/.
+The site is published with GitHub Pages from the **main** branch, **/ (root)** folder, at https://osmantuerkmen.github.io/. Every push to main redeploys it within a minute or two (see the **Actions** tab).
 
-The address only becomes available after a successful deployment. Relative asset paths support hosting under the repository subpath.
-
-GitHub Pages for a private repository requires an eligible paid GitHub plan. With GitHub Free, the repository must be public to use Pages. Repository visibility has not been changed as part of creating this template.
+The repository is named `osmantuerkmen.github.io`, which is why the site is served at the root address instead of a subpath.
 
 [GitHub documentation on publishing sources](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)
