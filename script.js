@@ -13,7 +13,7 @@ if ('IntersectionObserver' in window) {
       observer.unobserve(el);
     }
   }, { rootMargin: '0px 0px -8% 0px' });
-  document.querySelectorAll('.section-heading, .about > *, .project, .experience > div:first-child, .experience-list article, .toolkit-grid > div, .contact-inner > *').forEach((el) => {
+  document.querySelectorAll('.section-heading, .about-copy, .project, .experience-list article, .toolkit-grid > div, .contact-inner > *').forEach((el) => {
     if (el.getBoundingClientRect().top < window.innerHeight) return;
     el.classList.add('reveal');
     observer.observe(el);
