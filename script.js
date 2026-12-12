@@ -52,4 +52,6 @@ if (nav && indicator && 'IntersectionObserver' in window) {
   }, { rootMargin: '-45% 0px -50% 0px' });
   document.querySelectorAll('main > section[id]').forEach((section) => spy.observe(section));
   window.addEventListener('resize', () => place(current));
+  // Link widths change with the language, so the highlight has to be re-measured.
+  document.addEventListener('langchange', () => place(current));
 }
