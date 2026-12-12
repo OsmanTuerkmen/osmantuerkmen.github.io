@@ -94,9 +94,8 @@
   };
 
   const stored = (() => { try { return localStorage.getItem(STORAGE_KEY); } catch { return null; } })();
-  const preferred = (navigator.languages || [navigator.language || '']).some((l) => /^de\b/i.test(l)) ? 'de' : 'en';
-  const initial = stored === 'de' || stored === 'en' ? stored : preferred;
-  if (initial !== 'en') apply(initial);
+  // English is the default; German only if the visitor picked it on an earlier visit.
+  if (stored === 'de') apply('de');
 
   const button = document.querySelector('#lang-switch');
   if (button) {

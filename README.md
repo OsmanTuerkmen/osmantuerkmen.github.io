@@ -7,7 +7,7 @@ An initial English portfolio template for GitHub Pages. Built with static HTML, 
 - index.html: copy, projects, experience, contact details and metadata.
 - styles.css: colors in :root, typography, layout and responsive styles.
 - script.js: the current year, the scroll-in reveal of sections and the nav highlight for the section in view.
-- i18n.js: the EN/DE language switch. English text stays in index.html; the German translations live in the `de` table, keyed by each element's `data-i18n` (text) or `data-i18n-attr` (attributes such as `aria-label` or `alt`). The choice is remembered in the browser; first-time visitors whose browser prefers German see German.
+- i18n.js: the EN/DE language switch. English text stays in index.html; the German translations live in the `de` table, keyed by each element's `data-i18n` (text) or `data-i18n-attr` (attributes such as `aria-label` or `alt`). English is always the default; a visitor who switches to German sees German again on their next visit.
 - favicon.svg: browser-tab monogram.
 - assets/osman-tuerkmen.jpg: portrait shown in the hero (square crop).
 - assets/logos/: locally hosted employer logos; see [logo sources](assets/logos/SOURCES.md).
